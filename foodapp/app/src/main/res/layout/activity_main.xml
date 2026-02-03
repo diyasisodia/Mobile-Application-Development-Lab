@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/light_brown">
+
+    <CheckBox
+        android:id="@+id/cbPizza"
+        android:text="Pizza - ₹200"
+        android:textColor="@color/black"
+        android:buttonTint="@color/light_green"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/cbBurger"
+        android:text="Burger - ₹150"
+        android:textColor="@color/black"
+        android:buttonTint="@color/light_green"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/cbPasta"
+        android:text="Pasta - ₹180"
+        android:textColor="@color/black"
+        android:buttonTint="@color/light_green"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/cbCoffee"
+        android:text="Coffee - ₹100"
+        android:textColor="@color/black"
+        android:buttonTint="@color/light_green"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:text="Submit Order"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/light_green"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

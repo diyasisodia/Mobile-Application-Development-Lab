@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Justified Text -->
+        <TextView
+            android:id="@+id/txtJustified"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Android is an open-source operating system used primarily for mobile devices. This text is justified to demonstrate text justification in Android applications."
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:justificationMode="inter_word"
+            android:paddingBottom="16dp"/>
+
+        <!-- Colored Text -->
+        <TextView
+            android:id="@+id/txtColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This text is displayed in RED color."
+            android:textSize="18sp"
+            android:textColor="#FF0000"
+            android:paddingBottom="16dp"/>
+
+        <!-- Font Style Text -->
+        <TextView
+            android:id="@+id/txtFont"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This text uses SERIF font and BOLD style."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#1A237E"
+            android:paddingBottom="16dp"/>
+
+        <!-- Italic Text -->
+        <TextView
+            android:id="@+id/txtItalic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This text is italic with different color."
+            android:textSize="18sp"
+            android:textStyle="italic"
+            android:textColor="#2E7D32"/>
+
+    </LinearLayout>
+</ScrollView>
